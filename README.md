@@ -1,3 +1,40 @@
+# Theajeetbhai ka Build Roadmap
+
+Namaste doston! Main hoon **Theajeetbhai**, aur ye repo mere liye sirf ek collection nahi hai — ye mera personal **master learning roadmap** hai. Yahan main apni pasandeeda technologies ko scratch se bana-bana kar seekhta hoon, taaki sirf use karna nahi, andar se samajhna bhi aa jaye. Neeche mere apne projects, seekhne ka order aur meri progress — sab ek jagah hai.
+
+## Mere Projects
+
+- **RIYA AI Assistant** — Mera apna AI assistant project, jise main step-by-step aur smart banana chahta hoon.
+- **Riya Music** — Music se juda mera project, jahan main audio aur user experience par kaam karta hoon.
+- **SR Auto Parts website** — Auto parts business ke liye banayi gayi website, real-world web development ka practical experience.
+- **Order Flow video series** — Order process ko simple aur mazedaar tareeke se samjhane wali video series.
+- **Bachho ki kahani series** — Bachho ke liye kahani series, jisme creativity aur storytelling dono ka maza hai.
+
+## Seekhne ka Order
+
+1. **Pehla phase — Game / Bot / Web Server:** Pehle apna khud ka game banao, phir ek bot, aur phir ek web server — taaki programming ki neev mazboot ho jaye.
+2. **Doosra phase — Database / Git / Neural Network:** Phir database banana seekho, Git ka andar ka system samjho, aur neural network scratch se banao.
+3. **Teesra phase — AI Model / Docker / OS:** Aakhir me apna AI model, Docker jaisi container technology, aur operating system banana seekho — ye hai asli master level!
+
+## Meri Progress
+
+- [ ] Build your own Game
+- [ ] Build your own Bot
+- [ ] Build your own Web Server
+- [ ] Build your own Database
+- [ ] Build your own Git
+- [ ] Build your own Neural Network
+- [ ] Build your own AI Model
+- [ ] Build your own Docker
+- [ ] Build your own Operating System
+- [ ] RIYA AI Assistant ko next level par le jana
+- [ ] Riya Music ko aur behtar banana
+- [ ] SR Auto Parts website ko grow karna
+- [ ] Order Flow video series complete karna
+- [ ] Bachho ki kahani series complete karna
+
+---
+
 [![Banner](https://codecrafters.io/images/new-ccgithub-banner.png)](https://codecrafters.io/github-banner)
 
 ## Build your own &lt;insert-technology-here&gt;
